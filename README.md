@@ -50,7 +50,3 @@ To view and manage data with Drizzle Studio:
 ```bash
 npm run db:studio
 ```
-
-## License
-
-MIT
