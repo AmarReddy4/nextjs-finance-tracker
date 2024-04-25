@@ -6,6 +6,7 @@ A personal finance tracker dashboard built with Next.js 14 and Drizzle ORM.
 
 - Track income and expenses
 - Categorize transactions
+- Add notes to transactions
 - View spending breakdown by category
 - Filter and search transactions
 - Dashboard with summary cards and charts
