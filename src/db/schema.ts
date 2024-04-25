@@ -8,6 +8,7 @@ export const transactions = sqliteTable("transactions", {
   category: text("category").notNull(),
   type: text("type", { enum: ["income", "expense"] }).notNull(),
   date: text("date").notNull(),
+  notes: text("notes"),
   createdAt: text("created_at")
     .default(sql`CURRENT_TIMESTAMP`)
     .notNull(),
