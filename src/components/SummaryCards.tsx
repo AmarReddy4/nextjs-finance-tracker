@@ -14,7 +14,7 @@ export default function SummaryCards({
 }: SummaryCardsProps) {
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div className="bg-white rounded-xl border border-gray-200 p-6">
+      <div className="bg-white rounded-xl border border-gray-200 p-6 hover:shadow-sm transition-shadow">
         <div className="flex items-center justify-between">
           <div>
             <p className="text-sm text-gray-500 font-medium">Total Income</p>
@@ -28,7 +28,7 @@ export default function SummaryCards({
         </div>
       </div>
 
-      <div className="bg-white rounded-xl border border-gray-200 p-6">
+      <div className="bg-white rounded-xl border border-gray-200 p-6 hover:shadow-sm transition-shadow">
         <div className="flex items-center justify-between">
           <div>
             <p className="text-sm text-gray-500 font-medium">Total Expenses</p>
@@ -42,7 +42,7 @@ export default function SummaryCards({
         </div>
       </div>
 
-      <div className="bg-white rounded-xl border border-gray-200 p-6">
+      <div className="bg-white rounded-xl border border-gray-200 p-6 hover:shadow-sm transition-shadow">
         <div className="flex items-center justify-between">
           <div>
             <p className="text-sm text-gray-500 font-medium">Balance</p>
